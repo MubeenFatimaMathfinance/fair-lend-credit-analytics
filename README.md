@@ -18,6 +18,5 @@ To measure disparity between unprivileged ($A=0$) and privileged ($A=1$) groups,
 
 $$DPD = |P(\hat{Y}=1 \mid A=0) - P(\hat{Y}=1 \mid A=1)|$$
 
-## Accuracy vs. Fairness Trade-Off
-![Fairness Trade-Off Chart](fairness_tradeoff.png)
+
 
