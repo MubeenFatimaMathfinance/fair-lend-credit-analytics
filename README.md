@@ -36,8 +36,6 @@ To satisfy rigorous academic benchmarks, the system evaluates models using two d
 * **Predictive Performance:** Classification Report, ROC-AUC Curves, Confusion Matrix, and Overall Accuracy Scores.
 * **Fairness Metrics:** **Demographic Parity Difference** and **Equalized Odds**, ensuring the predictive parity remains uniform across demographic sub-groups.
 
-> 💡 *[Optional Placeholder: Insert a brief description or mathematical formulation of the Fairness metric you implemented here.]*
-
 ### 3. The Accuracy-Fairness Trade-Off
-A key contribution of this project is mapping the optimization curve between absolute model accuracy and fairness parity limits, visualized below:
+A key contribution of this project is mapping the optimization curve between absolute model accuracy and fairness parity limits.
 
